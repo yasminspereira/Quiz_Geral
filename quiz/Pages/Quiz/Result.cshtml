@@ -1,0 +1,10 @@
+﻿@page
+@model QuizApp.Pages.Quiz.ResultModel
+@{
+    ViewData["Title"] = "Resultado";
+}
+
+<h1>Resultado</h1>
+<p class="lead">Você acertou <strong>@Model.Score</strong> de <strong>@Model.Total</strong> perguntas.</p>
+
+<a asp-page="/Quiz/Index" class="btn btn-secondary">Tentar novamente</a>

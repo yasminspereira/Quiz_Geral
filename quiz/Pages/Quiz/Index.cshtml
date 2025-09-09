@@ -1,0 +1,29 @@
+﻿@page
+@model QuizASP.Pages.Quiz.IndexModel
+@{
+    ViewData["Title"] = "Quiz";
+}
+
+<h2>Quiz</h2>
+
+<form method="post">
+    <div>
+        <label>1) Quantos dias tem um ano?</label><br />
+        <input type="radio" name="Pergunta1" value="365" /> 365<br />
+        <input type="radio" name="Pergunta1" value="366" /> 366<br />
+    </div>
+
+    <div>
+        <label>2) Qual é a capital do Brasil?</label><br />
+        <input type="radio" name="Pergunta2" value="Rio de Janeiro" /> Rio de Janeiro<br />
+        <input type="radio" name="Pergunta2" value="Brasília" /> Brasília<br />
+        <input type="radio" name="Pergunta2" value="São Paulo" /> São Paulo<br />
+    </div>
+
+    <button type="submit">Enviar</button>
+</form>
+
+@if (Model.Resultado != null)
+{
+    <h3>@Model.Resultado</h3>
+}
